@@ -5,6 +5,34 @@
 
 ---
 
+## 🎮 Currently
+
+<p align="center">
+  <a href="https://github.com/GotYourGoatGames">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="gotyourgoat-dark.png">
+      <img src="gotyourgoat-light.png" alt="Got Your Goat Games" width="480">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  Building story-driven games at <a href="https://github.com/GotYourGoatGames"><b>Got Your Goat Games</b></a>, my independent studio.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CEO-E8A317?style=flat-square" alt="CEO">
+  <img src="https://img.shields.io/badge/Developer-141311?style=flat-square" alt="Developer">
+  <img src="https://img.shields.io/badge/3D_Model_Artist-E8A317?style=flat-square" alt="3D Model Artist">
+  <img src="https://img.shields.io/badge/Sound_Designer-141311?style=flat-square" alt="Sound Designer">
+</p>
+
+<p align="center">
+  Our first title is a third-person narrative action game, not announced yet.
+</p>
+
+---
+
 ## 🏆 Achievements
 
 | | Competition | Result |
