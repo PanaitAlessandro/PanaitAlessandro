@@ -22,9 +22,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/CEO-E8A317?style=flat-square" alt="CEO">
-  <img src="https://img.shields.io/badge/Developer-141311?style=flat-square" alt="Developer">
+  <img src="https://img.shields.io/badge/Developer-57534E?style=flat-square" alt="Developer">
   <img src="https://img.shields.io/badge/3D_Model_Artist-E8A317?style=flat-square" alt="3D Model Artist">
-  <img src="https://img.shields.io/badge/Sound_Designer-141311?style=flat-square" alt="Sound Designer">
+  <img src="https://img.shields.io/badge/Sound_Designer-57534E?style=flat-square" alt="Sound Designer">
 </p>
 
 <p align="center">
