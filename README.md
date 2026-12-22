@@ -2,38 +2,31 @@
   <img src="gi.gif" width="480">
 </p>
 
+## Got Your Goat Games
 
----
+<a href="https://github.com/GotYourGoatGames">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="gotyourgoat-dark.png">
+    <img src="gotyourgoat-light.png" alt="Got Your Goat Games" width="440">
+  </picture>
+</a>
 
-## 🎮 Currently
+I run a small game studio, [Got Your Goat Games](https://github.com/GotYourGoatGames). I am its CEO, developer, model artist and sound maker.
 
-<p align="center">
-  <a href="https://github.com/GotYourGoatGames">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="gotyourgoat-dark.png">
-      <img src="gotyourgoat-light.png" alt="Got Your Goat Games" width="480">
-    </picture>
-  </a>
-</p>
+We are working on our first game, a third-person action game in Unreal Engine. There is nothing to show yet.
 
-<p align="center">
-  Building story-driven games at <a href="https://github.com/GotYourGoatGames"><b>Got Your Goat Games</b></a>, my independent studio.
-</p>
+## RoboCup Junior
 
-<p align="center">
-  <img src="https://img.shields.io/badge/CEO-E8A317?style=flat-square" alt="CEO">
-  <img src="https://img.shields.io/badge/Developer-57534E?style=flat-square" alt="Developer">
-  <img src="https://img.shields.io/badge/3D_Model_Artist-E8A317?style=flat-square" alt="3D Model Artist">
-  <img src="https://img.shields.io/badge/Sound_Designer-57534E?style=flat-square" alt="Sound Designer">
-</p>
+Tools I wrote for my team, [!Washing Machine Robotics](https://github.com/WashingMachineRobocupJR), and for anyone else who competes in Rescue Line.
 
-<p align="center">
-  Our first title is a third-person narrative action game, not announced yet.
-</p>
+| Project | What it does |
+|:--|:--|
+| [rescue-line-simulator](https://github.com/WashingMachineRobocupJR/rescue-line-simulator) | Build a course in the browser, program a virtual robot and score the run |
+| [pid-scope](https://github.com/WashingMachineRobocupJR/pid-scope) | Plots robot telemetry live in the terminal, to tune a PID |
+| [rescue-line-scorer](https://github.com/WashingMachineRobocupJR/rescue-line-scorer) | Keeps the score of a practice run, one key per event |
+| [rescue-run-timer](https://github.com/WashingMachineRobocupJR/rescue-run-timer) | Eight-minute competition timer with an event log |
 
----
-
-## 🏆 Achievements
+## Achievements
 
 | | Competition | Result |
 |:-:|:--|:--|
@@ -42,3 +35,7 @@
 | 🤖 | **ReplyChallenge AI Agent Challenge 2026** | ![Rank](https://img.shields.io/badge/🌍_24th_Worldwide-blueviolet?style=flat-square) |
 | 🛡️ | **OliCyber 2026** | ![Rank](https://img.shields.io/badge/📍_128th_in_Italy-009246?style=flat-square) |
 | 🦾 | **RoboCup Junior** | ![Rank](https://img.shields.io/badge/📍_20th-orange?style=flat-square) |
+
+## What I use
+
+C#, Python, TypeScript, Unreal Engine, Blender.
