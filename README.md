@@ -35,7 +35,3 @@ Tools I wrote for my team, [!Washing Machine Robotics](https://github.com/Washin
 | 🤖 | **ReplyChallenge AI Agent Challenge 2026** | ![Rank](https://img.shields.io/badge/🌍_24th_Worldwide-blueviolet?style=flat-square) |
 | 🛡️ | **OliCyber 2026** | ![Rank](https://img.shields.io/badge/📍_128th_in_Italy-009246?style=flat-square) |
 | 🦾 | **RoboCup Junior** | ![Rank](https://img.shields.io/badge/📍_20th-orange?style=flat-square) |
-
-## What I use
-
-C#, Python, TypeScript, Unreal Engine, Blender.
